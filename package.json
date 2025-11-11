@@ -1,0 +1,22 @@
+{
+  "name": "mcp-thingsboard",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^...",
+    "dotenv": "^...",
+    "express": "^",
+    "zod": "^3"
+  },
+  "devDependencies": {
+    "@types/express": "^",
+    "@types/node": "^",
+    "tsx": "^",
+    "typescript": "^"
+  }
+}
